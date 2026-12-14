@@ -1,0 +1,33 @@
+# Mismos recursos para el proxy en todas las pruebas. Las variables CACHE_* las fija
+# scripts/run_experiments.py en cada escenario (los valores por defecto sirven para demo).
+services:
+  origin:
+    image: nginx:1.27-alpine
+    volumes:
+      - ./docker/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./origin/files:/usr/share/nginx/html/files:ro
+    cpus: 2.0
+    mem_limit: 1g
+
+  proxy:
+    build: { context: ., target: proxy }
+    environment:
+      ORIGIN: http://origin:80
+      CACHE_POLICY: ${CACHE_POLICY:-lru}      # none | lru | lfu
+      CACHE_SIZE_MB: ${CACHE_SIZE_MB:-64}
+      CACHE_SHARDS: ${CACHE_SHARDS:-1}
+      DEFAULT_TTL: ${DEFAULT_TTL:-300s}
+      STALE_IF_ERROR: ${STALE_IF_ERROR:-300s}
+      RATE_LIMIT: ${RATE_LIMIT:-0}            # peticiones/s por IP; 0 = desactivado
+      BLOCKED_PATHS: ${BLOCKED_PATHS:-}
+    ports: ["8080:8080", "9090:9090"]
+    depends_on: [origin]
+    cpus: 2.0
+    mem_limit: 1g
+    ulimits: { nofile: { soft: 65536, hard: 65536 } }
+
+  loadgen:
+    build: { context: ., target: loadgen }
+    profiles: ["tools"]
+    depends_on: [proxy]
+    ulimits: { nofile: { soft: 65536, hard: 65536 } }

@@ -1,0 +1,42 @@
+{
+  "duracion_consultas_con_origen_caido_s": 2.1,
+  "durante_la_caida": {
+    "populares": {
+      "requests": 100,
+      "status": {
+        "200": 100
+      },
+      "x_cache": {
+        "STALE": 100
+      }
+    },
+    "poco_populares": {
+      "requests": 100,
+      "status": {
+        "200": 100
+      },
+      "x_cache": {
+        "STALE": 100
+      }
+    },
+    "nunca_vistos": {
+      "requests": 20,
+      "status": {
+        "502": 20
+      },
+      "x_cache": {
+        "NONE": 20
+      }
+    }
+  },
+  "segundos_hasta_validar_de_nuevo_contra_origen": 0.11,
+  "nunca_vistos_tras_recuperar": {
+    "requests": 5,
+    "status": {
+      "404": 5
+    },
+    "x_cache": {
+      "MISS": 5
+    }
+  }
+}

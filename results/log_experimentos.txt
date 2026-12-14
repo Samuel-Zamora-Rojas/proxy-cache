@@ -1,0 +1,258 @@
+[1/75] none 32MB clientes=10 rep=1
+    rps=2067 p99=65.7ms hit=0.00% err=0 cpu=203%
+[2/75] lru 32MB clientes=10 rep=1
+    rps=4526 p99=66.1ms hit=49.37% err=0 cpu=204%
+[3/75] lru 160MB clientes=10 rep=1
+    rps=8096 p99=58.6ms hit=82.61% err=0 cpu=204%
+[4/75] lfu 32MB clientes=10 rep=1
+    rps=5199 p99=64.8ms hit=61.23% err=0 cpu=202%
+[5/75] lfu 160MB clientes=10 rep=1
+    rps=8651 p99=57.3ms hit=86.45% err=0 cpu=204%
+[6/75] none 32MB clientes=100 rep=1
+    rps=2348 p99=188.8ms hit=0.00% err=0 cpu=201%
+[7/75] lru 32MB clientes=100 rep=1
+    rps=3606 p99=112.8ms hit=48.79% err=0 cpu=199%
+[8/75] lru 160MB clientes=100 rep=1
+    rps=7821 p99=91.6ms hit=82.59% err=0 cpu=201%
+[9/75] lfu 32MB clientes=100 rep=1
+    rps=4589 p99=104.7ms hit=61.34% err=0 cpu=199%
+[10/75] lfu 160MB clientes=100 rep=1
+    rps=8535 p99=89.7ms hit=85.02% err=0 cpu=199%
+[11/75] none 32MB clientes=1000 rep=1
+    rps=2375 p99=1091.9ms hit=0.00% err=0 cpu=198%
+[12/75] lru 32MB clientes=1000 rep=1
+    rps=3647 p99=1091.2ms hit=45.99% err=0 cpu=200%
+[13/75] lru 160MB clientes=1000 rep=1
+    rps=7123 p99=1014.6ms hit=81.90% err=0 cpu=196%
+[14/75] lfu 32MB clientes=1000 rep=1
+    rps=4353 p99=1095.7ms hit=62.04% err=0 cpu=196%
+[15/75] lfu 160MB clientes=1000 rep=1
+    rps=7769 p99=1011.1ms hit=84.72% err=0 cpu=201%
+[16/75] none 32MB clientes=10 rep=2
+    rps=2045 p99=66.1ms hit=0.00% err=0 cpu=202%
+[17/75] lru 32MB clientes=10 rep=2
+    rps=4500 p99=66.0ms hit=49.40% err=0 cpu=205%
+[18/75] lru 160MB clientes=10 rep=2
+    rps=8068 p99=59.0ms hit=82.57% err=0 cpu=202%
+[19/75] lfu 32MB clientes=10 rep=2
+    rps=5183 p99=64.7ms hit=59.63% err=0 cpu=202%
+[20/75] lfu 160MB clientes=10 rep=2
+    rps=8673 p99=57.0ms hit=86.82% err=0 cpu=204%
+[21/75] none 32MB clientes=100 rep=2
+    rps=2334 p99=192.8ms hit=0.00% err=0 cpu=199%
+[22/75] lru 32MB clientes=100 rep=2
+    rps=3840 p99=110.3ms hit=48.87% err=0 cpu=202%
+[23/75] lru 160MB clientes=100 rep=2
+    rps=8003 p99=91.9ms hit=82.62% err=0 cpu=198%
+[24/75] lfu 32MB clientes=100 rep=2
+    rps=4412 p99=105.9ms hit=59.27% err=0 cpu=201%
+[25/75] lfu 160MB clientes=100 rep=2
+    rps=8417 p99=89.9ms hit=85.24% err=0 cpu=197%
+[26/75] none 32MB clientes=1000 rep=2
+    rps=2370 p99=1097.2ms hit=0.00% err=0 cpu=197%
+[27/75] lru 32MB clientes=1000 rep=2
+    rps=3682 p99=1016.1ms hit=45.72% err=0 cpu=196%
+[28/75] lru 160MB clientes=1000 rep=2
+    rps=7272 p99=989.4ms hit=82.08% err=0 cpu=199%
+[29/75] lfu 32MB clientes=1000 rep=2
+    rps=4412 p99=1005.3ms hit=60.37% err=0 cpu=198%
+[30/75] lfu 160MB clientes=1000 rep=2
+    rps=7978 p99=1004.3ms hit=84.93% err=0 cpu=199%
+[31/75] none 32MB clientes=10 rep=3
+    rps=2184 p99=64.4ms hit=0.00% err=0 cpu=203%
+[32/75] lru 32MB clientes=10 rep=3
+    rps=4574 p99=65.6ms hit=49.52% err=0 cpu=202%
+[33/75] lru 160MB clientes=10 rep=3
+    rps=8358 p99=58.2ms hit=82.53% err=0 cpu=203%
+[34/75] lfu 32MB clientes=10 rep=3
+    rps=5420 p99=64.1ms hit=59.45% err=0 cpu=203%
+[35/75] lfu 160MB clientes=10 rep=3
+    rps=8835 p99=56.1ms hit=86.62% err=0 cpu=202%
+[36/75] none 32MB clientes=100 rep=3
+    rps=2386 p99=189.7ms hit=0.00% err=0 cpu=203%
+[37/75] lru 32MB clientes=100 rep=3
+    rps=3879 p99=107.6ms hit=48.80% err=0 cpu=201%
+[38/75] lru 160MB clientes=100 rep=3
+    rps=8104 p99=91.0ms hit=82.60% err=0 cpu=201%
+[39/75] lfu 32MB clientes=100 rep=3
+    rps=4565 p99=104.8ms hit=58.47% err=0 cpu=201%
+[40/75] lfu 160MB clientes=100 rep=3
+    rps=8552 p99=89.9ms hit=84.99% err=0 cpu=203%
+[41/75] none 32MB clientes=1000 rep=3
+    rps=2414 p99=1000.0ms hit=0.00% err=0 cpu=195%
+[42/75] lru 32MB clientes=1000 rep=3
+    rps=3729 p99=995.8ms hit=45.74% err=0 cpu=201%
+[43/75] lru 160MB clientes=1000 rep=3
+    rps=7329 p99=1001.4ms hit=82.02% err=0 cpu=199%
+[44/75] lfu 32MB clientes=1000 rep=3
+    rps=4371 p99=1087.4ms hit=60.31% err=0 cpu=196%
+[45/75] lfu 160MB clientes=1000 rep=3
+    rps=7968 p99=1001.1ms hit=84.71% err=0 cpu=200%
+[46/75] none 32MB clientes=10 rep=4
+    rps=2200 p99=64.8ms hit=0.00% err=0 cpu=202%
+[47/75] lru 32MB clientes=10 rep=4
+    rps=4522 p99=66.0ms hit=49.27% err=0 cpu=202%
+[48/75] lru 160MB clientes=10 rep=4
+    rps=8334 p99=58.4ms hit=82.52% err=0 cpu=204%
+[49/75] lfu 32MB clientes=10 rep=4
+    rps=5378 p99=64.1ms hit=60.78% err=0 cpu=204%
+[50/75] lfu 160MB clientes=10 rep=4
+    rps=8818 p99=56.5ms hit=86.65% err=0 cpu=201%
+[51/75] none 32MB clientes=100 rep=4
+    rps=2405 p99=185.8ms hit=0.00% err=0 cpu=199%
+[52/75] lru 32MB clientes=100 rep=4
+    rps=3898 p99=106.5ms hit=48.79% err=0 cpu=198%
+[53/75] lru 160MB clientes=100 rep=4
+    rps=8028 p99=91.0ms hit=82.66% err=0 cpu=202%
+[54/75] lfu 32MB clientes=100 rep=4
+    rps=4559 p99=105.4ms hit=61.61% err=0 cpu=202%
+[55/75] lfu 160MB clientes=100 rep=4
+    rps=8524 p99=90.3ms hit=86.21% err=0 cpu=200%
+[56/75] none 32MB clientes=1000 rep=4
+    rps=2452 p99=1093.4ms hit=0.00% err=0 cpu=201%
+[57/75] lru 32MB clientes=1000 rep=4
+    rps=3705 p99=1003.2ms hit=45.97% err=0 cpu=200%
+[58/75] lru 160MB clientes=1000 rep=4
+    rps=7272 p99=1012.1ms hit=81.76% err=0 cpu=199%
+[59/75] lfu 32MB clientes=1000 rep=4
+    rps=4240 p99=1100.0ms hit=60.20% err=0 cpu=201%
+[60/75] lfu 160MB clientes=1000 rep=4
+    rps=7846 p99=999.8ms hit=84.81% err=0 cpu=203%
+[61/75] none 32MB clientes=10 rep=5
+    rps=2191 p99=64.9ms hit=0.00% err=0 cpu=203%
+[62/75] lru 32MB clientes=10 rep=5
+    rps=4553 p99=65.9ms hit=49.44% err=0 cpu=204%
+[63/75] lru 160MB clientes=10 rep=5
+    rps=8337 p99=58.4ms hit=82.53% err=0 cpu=202%
+[64/75] lfu 32MB clientes=10 rep=5
+    rps=5317 p99=64.3ms hit=59.98% err=0 cpu=204%
+[65/75] lfu 160MB clientes=10 rep=5
+    rps=8822 p99=56.6ms hit=86.66% err=0 cpu=202%
+[66/75] none 32MB clientes=100 rep=5
+    rps=2377 p99=188.8ms hit=0.00% err=0 cpu=200%
+[67/75] lru 32MB clientes=100 rep=5
+    rps=3967 p99=108.3ms hit=48.97% err=0 cpu=200%
+[68/75] lru 160MB clientes=100 rep=5
+    rps=8001 p99=90.6ms hit=82.76% err=0 cpu=197%
+[69/75] lfu 32MB clientes=100 rep=5
+    rps=4663 p99=104.3ms hit=61.26% err=0 cpu=202%
+[70/75] lfu 160MB clientes=100 rep=5
+    rps=8645 p99=90.1ms hit=85.57% err=0 cpu=198%
+[71/75] none 32MB clientes=1000 rep=5
+    rps=2433 p99=1001.4ms hit=0.00% err=0 cpu=200%
+[72/75] lru 32MB clientes=1000 rep=5
+    rps=3669 p99=1005.3ms hit=45.82% err=0 cpu=198%
+[73/75] lru 160MB clientes=1000 rep=5
+    rps=7378 p99=986.3ms hit=81.89% err=0 cpu=201%
+[74/75] lfu 32MB clientes=1000 rep=5
+    rps=4373 p99=1088.3ms hit=59.55% err=0 cpu=198%
+[75/75] lfu 160MB clientes=1000 rep=5
+    rps=7971 p99=996.3ms hit=85.13% err=0 cpu=202%
+calentando caché...
+deteniendo origen...
+levantando origen...
+{
+  "origin_down_seconds": 13.5,
+  "during_outage": {
+    "tail": {
+      "status": {
+        "200": 100
+      },
+      "x_cache": {
+        "STALE": 100
+      }
+    },
+    "top": {
+      "status": {
+        "200": 100
+      },
+      "x_cache": {
+        "STALE": 100
+      }
+    }
+  },
+  "recovery_seconds_after_origin_start": 0.9571852684020996
+}
+[1/24] lru 32MB clientes=100 rep=1
+    rps=3190 p99=190.2ms hit=47.38% err=0 cpu=200%
+[2/24] lru 160MB clientes=100 rep=1
+    rps=7511 p99=92.9ms hit=82.52% err=0 cpu=198%
+[3/24] lfu 32MB clientes=100 rep=1
+    rps=3850 p99=189.0ms hit=68.04% err=0 cpu=199%
+[4/24] lfu 160MB clientes=100 rep=1
+    rps=8190 p99=92.2ms hit=88.69% err=0 cpu=201%
+[5/24] lru 32MB clientes=1000 rep=1
+    rps=3268 p99=1109.4ms hit=43.77% err=0 cpu=202%
+[6/24] lru 160MB clientes=1000 rep=1
+    rps=6840 p99=1119.4ms hit=81.26% err=0 cpu=201%
+[7/24] lfu 32MB clientes=1000 rep=1
+    rps=3853 p99=1383.6ms hit=64.24% err=0 cpu=200%
+[8/24] lfu 160MB clientes=1000 rep=1
+    rps=7432 p99=1297.8ms hit=88.60% err=0 cpu=197%
+[9/24] lru 32MB clientes=100 rep=2
+    rps=3284 p99=182.4ms hit=47.34% err=0 cpu=201%
+[10/24] lru 160MB clientes=100 rep=2
+    rps=7623 p99=92.9ms hit=82.54% err=0 cpu=198%
+[11/24] lfu 32MB clientes=100 rep=2
+    rps=3757 p99=188.6ms hit=67.38% err=0 cpu=203%
+[12/24] lfu 160MB clientes=100 rep=2
+    rps=8239 p99=92.3ms hit=88.30% err=0 cpu=197%
+[13/24] lru 32MB clientes=1000 rep=2
+    rps=3251 p99=1191.8ms hit=44.07% err=0 cpu=201%
+[14/24] lru 160MB clientes=1000 rep=2
+    rps=6905 p99=1112.5ms hit=81.34% err=0 cpu=196%
+[15/24] lfu 32MB clientes=1000 rep=2
+    rps=4067 p99=1397.8ms hit=66.49% err=0 cpu=199%
+[16/24] lfu 160MB clientes=1000 rep=2
+    rps=7598 p99=1286.2ms hit=87.95% err=0 cpu=198%
+[17/24] lru 32MB clientes=100 rep=3
+    rps=3333 p99=187.4ms hit=47.42% err=0 cpu=200%
+[18/24] lru 160MB clientes=100 rep=3
+    rps=7535 p99=93.0ms hit=82.35% err=0 cpu=204%
+[19/24] lfu 32MB clientes=100 rep=3
+    rps=3818 p99=188.8ms hit=68.39% err=0 cpu=199%
+[20/24] lfu 160MB clientes=100 rep=3
+    rps=8064 p99=92.8ms hit=88.65% err=0 cpu=197%
+[21/24] lru 32MB clientes=1000 rep=3
+    rps=3184 p99=1195.3ms hit=43.61% err=0 cpu=198%
+[22/24] lru 160MB clientes=1000 rep=3
+    rps=6603 p99=1105.1ms hit=81.34% err=0 cpu=201%
+[23/24] lfu 32MB clientes=1000 rep=3
+    rps=3351 p99=1597.1ms hit=67.75% err=0 cpu=202%
+[24/24] lfu 160MB clientes=1000 rep=3
+    rps=6767 p99=1412.6ms hit=89.06% err=0 cpu=201%
+# Resumen (promedio ± desviación estándar entre repeticiones)
+
+| política | caché MB | clientes | rps | p95 ms | p99 ms | hit ratio | CPU % | mem MB |
+|---|---|---|---|---|---|---|---|---|
+| lfu | 32 | 10 | 5299 ± 105 | 2.3 ± 0.1 | 64.4 ± 0.3 | 0.602 ± 0.008 | 203 ± 1 | 111 ± 3 |
+| lfu | 32 | 100 | 4558 ± 91 | 93.3 ± 0.5 | 105.0 ± 0.6 | 0.604 ± 0.014 | 201 ± 2 | 317 ± 21 |
+| lfu | 32 | 1000 | 4350 ± 65 | 798.4 ± 6.8 | 1075.3 ± 39.5 | 0.605 ± 0.009 | 198 ± 2 | 615 ± 5 |
+| lfu | 160 | 10 | 8760 ± 90 | 1.4 ± 0.0 | 56.7 ± 0.5 | 0.866 ± 0.001 | 203 ± 1 | 408 ± 3 |
+| lfu | 160 | 100 | 8534 ± 82 | 81.7 ± 0.2 | 90.0 ± 0.2 | 0.854 ± 0.005 | 199 ± 2 | 436 ± 4 |
+| lfu | 160 | 1000 | 7906 ± 94 | 601.5 ± 8.8 | 1002.5 ± 5.6 | 0.849 ± 0.002 | 201 ± 2 | 790 ± 52 |
+| lru | 32 | 10 | 4535 ± 29 | 2.8 ± 0.0 | 65.9 ± 0.2 | 0.494 ± 0.001 | 203 ± 1 | 112 ± 5 |
+| lru | 32 | 100 | 3838 ± 138 | 96.1 ± 0.8 | 109.1 ± 2.5 | 0.488 ± 0.001 | 200 ± 2 | 323 ± 30 |
+| lru | 32 | 1000 | 3686 ± 32 | 797.5 ± 8.0 | 1022.4 ± 39.2 | 0.458 ± 0.001 | 199 ± 2 | 620 ± 28 |
+| lru | 160 | 10 | 8239 ± 143 | 1.4 ± 0.0 | 58.6 ± 0.3 | 0.826 ± 0.000 | 203 ± 1 | 417 ± 4 |
+| lru | 160 | 100 | 7991 ± 104 | 82.6 ± 0.1 | 91.2 ± 0.5 | 0.826 ± 0.001 | 200 ± 2 | 444 ± 5 |
+| lru | 160 | 1000 | 7275 ± 96 | 621.7 ± 37.4 | 1000.7 ± 12.8 | 0.819 ± 0.001 | 199 ± 2 | 838 ± 40 |
+| none | 0 | 10 | 2138 ± 75 | 12.0 ± 1.4 | 65.2 ± 0.7 | 0.000 ± 0.000 | 203 ± 0 | 71 ± 16 |
+| none | 0 | 100 | 2370 ± 29 | 102.7 ± 0.6 | 189.2 ± 2.5 | 0.000 ± 0.000 | 200 ± 2 | 314 ± 13 |
+| none | 0 | 1000 | 2409 ± 36 | 854.7 ± 45.2 | 1056.8 ± 51.2 | 0.000 ± 0.000 | 198 ± 2 | 548 ± 23 |
+
+Gráficos en results/figures/
+# Resumen (promedio ± desviación estándar entre repeticiones)
+
+| política | caché MB | clientes | rps | p95 ms | p99 ms | hit ratio | CPU % | mem MB |
+|---|---|---|---|---|---|---|---|---|
+| lfu | 32 | 100 | 3808 ± 47 | 101.3 ± 0.3 | 188.8 ± 0.2 | 0.679 ± 0.005 | 201 ± 2 | 362 ± 1 |
+| lfu | 32 | 1000 | 3757 ± 368 | 1065.5 ± 117.3 | 1459.5 ± 119.4 | 0.662 ± 0.018 | 201 ± 1 | 764 ± 41 |
+| lfu | 160 | 100 | 8164 ± 90 | 82.7 ± 0.2 | 92.4 ± 0.3 | 0.885 ± 0.002 | 198 ± 2 | 446 ± 9 |
+| lfu | 160 | 1000 | 7266 ± 440 | 744.7 ± 51.3 | 1332.2 ± 69.9 | 0.885 ± 0.006 | 199 ± 2 | 869 ± 43 |
+| lru | 32 | 100 | 3269 ± 73 | 100.7 ± 0.6 | 186.7 ± 3.9 | 0.474 ± 0.000 | 200 ± 1 | 351 ± 11 |
+| lru | 32 | 1000 | 3234 ± 45 | 903.4 ± 4.8 | 1165.5 ± 48.6 | 0.438 ± 0.002 | 200 ± 2 | 657 ± 36 |
+| lru | 160 | 100 | 7556 ± 59 | 83.8 ± 0.2 | 92.9 ± 0.0 | 0.825 ± 0.001 | 200 ± 3 | 435 ± 7 |
+| lru | 160 | 1000 | 6783 ± 159 | 713.0 ± 2.1 | 1112.3 ± 7.1 | 0.813 ± 0.000 | 200 ± 3 | 823 ± 27 |
+
+Gráficos en results/figures/
